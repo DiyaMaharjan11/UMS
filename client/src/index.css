@@ -1,0 +1,142 @@
+/* eslint-disable @typescript-eslint/no-unused-vars */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..150,100..900;1,9..150,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  :root {
+    --app-background: #f5f1eb;
+    --app-surface: #ffffff;
+    --app-surface-alt: #faf7f2;
+    --app-panel: #eae2d6;
+    --app-border: #e2d6c6;
+    --app-text: #1a1e24;
+    --app-soft-text: #4a515a;
+    --app-muted-text: #6c737e;
+    --app-primary: #e07a5f;
+    --app-clay: #d97706;
+    --app-accent: #2a9d8f;
+    --app-danger: #e63946;
+    --app-success: #2a9d8f;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--app-background);
+  }
+
+  body {
+    margin: 0;
+    background: radial-gradient(circle at 50% 0%, #faf6f0 0%, #f5f1eb 100%);
+    color: var(--app-text);
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    border-color: var(--app-border);
+  }
+}
+
+@layer components {
+  /* Skeuomorphic Warm Clay/Cream Convex Card */
+  .app-card,
+  .skeuo-card {
+    background: linear-gradient(145deg, #ffffff, #faf6f0);
+    border: 1px solid rgba(226, 214, 198, 0.8);
+    border-top: 1px solid rgba(255, 255, 255, 1);
+    box-shadow: 8px 10px 24px rgba(185, 170, 150, 0.3), -6px -6px 16px #ffffff;
+    border-radius: 1.25rem;
+    color: var(--app-text);
+  }
+
+  /* Recessed Clay Panel */
+  .skeuo-card-recessed {
+    background: #ede5da;
+    border: 1px solid rgba(215, 200, 182, 0.6);
+    box-shadow: inset 4px 4px 8px rgba(180, 165, 145, 0.35), inset -4px -4px 8px #ffffff;
+    border-radius: 1rem;
+  }
+
+  /* Recessed Input Field */
+  .app-input,
+  .skeuo-input {
+    width: 100%;
+    border-radius: 0.75rem;
+    background: #f2ebe1;
+    border: 1px solid #e0d2c0;
+    box-shadow: inset 3px 3px 6px rgba(180, 165, 145, 0.35), inset -2px -2px 4px #ffffff;
+    padding: 0.625rem 0.875rem;
+    color: #1a1e24;
+    font-weight: 600;
+    transition: all 0.2s ease;
+  }
+
+  .app-input::placeholder,
+  .skeuo-input::placeholder {
+    color: #767c82;
+    font-weight: 400;
+  }
+
+  .app-input:focus,
+  .skeuo-input:focus {
+    outline: none;
+    border-color: #e07a5f;
+    box-shadow: inset 2px 2px 4px rgba(180, 165, 145, 0.3), 0 0 12px rgba(224, 122, 95, 0.4);
+  }
+
+  /* Skeuomorphic Embossed Terracotta / Clay Buttons */
+  .skeuo-btn-primary {
+    background: linear-gradient(180deg, #e07a5f 0%, #c85a3f 100%);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-bottom: 2px solid #a4432c;
+    box-shadow: 4px 6px 14px rgba(200, 90, 60, 0.3), -2px -2px 6px #ffffff, inset 0px 1px 1px rgba(255, 255, 255, 0.5);
+    color: #ffffff;
+    font-weight: 700;
+    transition: all 0.15s ease;
+  }
+
+  .skeuo-btn-primary:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+    box-shadow: 6px 8px 18px rgba(200, 90, 60, 0.4), -2px -2px 6px #ffffff, inset 0px 1px 1px rgba(255, 255, 255, 0.6);
+  }
+
+  .skeuo-btn-primary:active {
+    transform: translateY(1px);
+    box-shadow: inset 2px 3px 5px rgba(0, 0, 0, 0.3);
+  }
+
+  .skeuo-btn-accent {
+    background: linear-gradient(180deg, #2a9d8f 0%, #1f7a6f 100%);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-bottom: 2px solid #165b53;
+    box-shadow: 4px 6px 14px rgba(42, 157, 143, 0.3), -2px -2px 6px #ffffff, inset 0px 1px 1px rgba(255, 255, 255, 0.5);
+    color: #ffffff;
+    font-weight: 700;
+    transition: all 0.15s ease;
+  }
+
+  .skeuo-btn-accent:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+
+  .skeuo-btn-accent:active {
+    transform: translateY(1px);
+    box-shadow: inset 2px 3px 5px rgba(0, 0, 0, 0.3);
+  }
+
+  /* Glossy Warm Clay Badges */
+  .skeuo-badge {
+    background: linear-gradient(180deg, #ffffff 0%, #f4eee6 100%);
+    border: 1px solid #e2d6c6;
+    box-shadow: 2px 3px 6px rgba(185, 170, 150, 0.25), -2px -2px 6px #ffffff, inset 0px 1px 1px #ffffff;
+  }
+}
