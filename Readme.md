@@ -1,0 +1,1 @@
+# Smart Univeristy managment System
